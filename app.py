@@ -242,7 +242,7 @@ def cached_convert(pdf_bytes: bytes) -> tuple[bytes, str]:
 st.set_page_config(page_title="Konverter e-Statement BCA", layout="wide")
 st.title("Konverter e-Statement BCA PDF → Excel")
 
-st.write("Dari Maul utk Etikon")
+st.write("Dari Maul & Pak Taufik Akuntansi Ismail utk Etikon")
 st.write(
     "Upload **banyak PDF** lalu klik **Proses**. "
     "Hasilnya **ZIP berisi file Excel**. "
@@ -354,3 +354,4 @@ if "result" in st.session_state:
 
     with st.expander("Lihat Log Proses (dropdown)"):
         st.text_area("Logs", value=res["log_text"], height=320)
+
